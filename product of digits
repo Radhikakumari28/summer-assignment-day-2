@@ -2,7 +2,6 @@
 
 int main() {
     int num, product = 1;
-
     printf("Enter a number: ");
     scanf("%d", &num);
 
